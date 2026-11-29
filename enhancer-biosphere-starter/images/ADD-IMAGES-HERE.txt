@@ -1,1 +1,0 @@
-Place approved image assets in this folder. The homepage hero expects hero-landscape.jpg.
